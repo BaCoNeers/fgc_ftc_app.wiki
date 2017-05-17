@@ -10,3 +10,9 @@ Don't Follow the instructions in section 4, those instructions do not use Git
 * Install TortoiseGit https://tortoisegit.org/download/
 * Install Git for windows https://git-for-windows.github.io/
 
+# Cloning the BaCoNeers FGC git repository with TortoiseGit
+Choose the directory where you want to build the project from. Don't use a GoogleDrive or One Drive for this, use a local disk. 
+* Navigate to the directory in Windows Explorer (Win+E) 
+* right-click and select "Git-Clone..."
+* Enter https://github.com/BaCoNeers/fgc_ftc_app.git and click OK
+After it has finished you should see a directory called fgc_ftc_app with a green tick overlay. The green tick indicates that the git project has no uncommitted changes.
