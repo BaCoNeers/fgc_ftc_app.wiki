@@ -16,3 +16,7 @@ Choose the directory where you want to build the project from. Don't use a Googl
 * right-click and select "Git-Clone..."
 * Enter https://github.com/BaCoNeers/fgc_ftc_app.git and click OK
 After it has finished you should see a directory called fgc_ftc_app with a green tick overlay. The green tick indicates that the git project has no uncommitted changes.
+
+# Importing the project into AndroidStudio
+* From Android Studio choose File|New|Import Project...
+* Select the folder you created above with TortoiseGit
