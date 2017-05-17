@@ -1,1 +1,1 @@
-Welcome to the fgc_ftc_app wiki!
+Welcome to the BaCoNeers wiki!
