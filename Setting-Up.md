@@ -8,7 +8,10 @@ Don't Follow the instructions in section 4, those instructions do not use Git
 
 # Installing Git
 * Install TortoiseGit https://tortoisegit.org/download/
-* Install Git for windows https://git-for-windows.github.io/
+* Install Git for windows https://git-for-windows.github.io/ 
+* Open a CMD.EXE window and type the following
+    `git config --global http.sslVerify false` *you will need this to get through the school wifi*
+
 
 # Cloning the BaCoNeers FGC git repository with TortoiseGit
 Choose the directory where you want to build the project from. Don't use a GoogleDrive or One Drive for this, use a local disk. 
