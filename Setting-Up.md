@@ -24,4 +24,4 @@ After it has finished you should see a directory called fgc_ftc_app with a green
 * From Android Studio choose File|New|Import Project...
 * Select the folder you created above with TortoiseGit
 
-*If Android Studio ever asks you to upgrade to Gradle 3.3 - Don't do it at least not yet.*
+*If Android Studio ever asks you to upgrade to Gradle 3.3 - Do it, but then disable Instant Run in File|Settings|Build, Execution, Deployment|Instant Run.*
