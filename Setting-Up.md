@@ -25,3 +25,10 @@ After it has finished you should see a directory called fgc_ftc_app with a green
 * Select the folder you created above with TortoiseGit
 
 *If Android Studio ever asks you to upgrade to Gradle 3.3 - Do it, but then disable Instant Run in File|Settings|Build, Execution, Deployment|Instant Run.*
+
+
+# Wireless connection to the robot controller
+These instruction have been summarised from [here](https://blog.jcole.us/2017/04/13/wireless-programming-for-ftc-robots)
+
+## First time setup
+* File|Settings|Tools|External Tools
